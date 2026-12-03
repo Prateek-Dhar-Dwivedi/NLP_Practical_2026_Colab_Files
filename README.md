@@ -22,6 +22,10 @@ This repository contains hands-on practical assignments and mini-projects implem
 | **Practical 04** | **SpamGuard**: Text Dataset Evaluation Lab | UCI SMS Spam Collection (5,572 messages) | Stratified Train/Test Split, Preprocessing Data Leakage Prevention, Sklearn Pipelines, 5-Fold Stratified CV, Multinomial Naive Bayes | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Prateek-Dhar-Dwivedi/NLP_Practical_2026_Colab_Files/blob/main/Practical_04_SpamGuard_Dataset_Evaluation.ipynb) |
 | **Practical 05** | **SmartSpam**: Naive Bayes vs. Logistic Regression | UCI SMS Spam Collection (5,572 messages) | BoW / TF-IDF, MultinomialNB vs. Logistic Regression Head-to-Head, Feature Weight Inspection, Interactive Checker | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Prateek-Dhar-Dwivedi/NLP_Practical_2026_Colab_Files/blob/main/Practical_05_SmartSpam_Naive_Bayes_Logistic_Regression.ipynb) |
 | **Practical 06** | **Classifier Evaluation Lab** | Breast Cancer Wisconsin Diagnostic & Multi-class Demo | Precision, Recall, F1-score, Confusion Matrix, Imbalanced Classification, Macro vs. Weighted Averaging | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Prateek-Dhar-Dwivedi/NLP_Practical_2026_Colab_Files/blob/main/Practical_06_Breast_Cancer_Classifier_Evaluation.ipynb) |
+| **Practical 07** | **Natural Language Generation (NLG)** | Structured Weather Data & Text Corpus | Content Determination → Surface Realization Pipeline, Template-Based NLG, Statistical N-gram Text Generation | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Prateek-Dhar-Dwivedi/NLP_Practical_2026_Colab_Files/blob/main/Practical_07_NLG_Complete.ipynb) |
+| **Practical 08** | **Machine Translation (MT)** | English–Hindi Parallel Examples & Corpus | MT Taxonomy, Indian-Language Morphology, Rule-Based MT with Reordering, IBM Model 1 (EM Alignment), NMT Concepts, BLEU Score | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Prateek-Dhar-Dwivedi/NLP_Practical_2026_Colab_Files/blob/main/Practical_08_NLP_Machine_Translation.ipynb) |
+| **Practical 09** | **Information Retrieval (IR)** | Multi-topic Document Collection | Inverted Index, Boolean Retrieval, Vector Space Model (TF-IDF), BM25 (`rank_bm25`), LSI (`TruncatedSVD`), Precision/Recall/F1/MAP | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Prateek-Dhar-Dwivedi/NLP_Practical_2026_Colab_Files/blob/main/Practical_09_NLP_Information_Retrieval.ipynb) |
+| **Practical 10** | **Lexical Resources, Stemming & POS Tagging** | WordNet, FrameNet & Penn Treebank Sample | WordNet Similarity (Path, Wu-Palmer), FrameNet Frames & Roles, Porter/Lancaster/Snowball Stemmers, POS Tagger from Scratch | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Prateek-Dhar-Dwivedi/NLP_Practical_2026_Colab_Files/blob/main/Practical_10_NLP_Lexical_Resources.ipynb) |
 
 ---
 
@@ -94,12 +98,52 @@ This repository contains hands-on practical assignments and mini-projects implem
 
 ---
 
+### 7. [Practical 07: Natural Language Generation (NLG)](Practical_07_NLG_Complete.ipynb)
+* **Objective:** Understand and implement classical and statistical approaches to generating coherent natural language text from structured data and corpora.
+* **Core Topics:**
+  * **Content-Determination → Surface-Realization Pipeline:** Filtering salient facts (e.g., weather bulletin fields) and converting them into fluent sentences.
+  * **Template-Based NLG:** Condition-based templates for consistent structure and controllable tone/formatting.
+  * **Statistical N-gram Text Generation:** Building n-gram language models and sampling sequences with frequency/probability distributions.
+
+---
+
+### 8. [Practical 08: Machine Translation (MT)](Practical_08_NLP_Machine_Translation.ipynb)
+* **Objective:** Explore the theoretical foundations, classical algorithms, and evaluation of Machine Translation systems, with focus on English–Hindi characteristics.
+* **Core Topics:**
+  * **MT Problem Taxonomy:** Direct, transfer-based, and interlingua-based translation paradigms and linguistic challenges.
+  * **Indian-Language Morphological Characteristics:** Comparing English (SVO) and Hindi (SOV) syntactic structures and rich inflectional morphology.
+  * **Rule-Based MT with Reordering:** Handling structural divergence and word-order transformations.
+  * **IBM Model 1 Word Alignment:** Learning bilingual lexical translation probabilities via Expectation-Maximization (EM).
+  * **Neural MT Concepts & Evaluation:** Conceptual path from SMT to Encoder–Decoder NMT, and automatic evaluation using **BLEU** (`nltk.translate.bleu_score`).
+
+---
+
+### 9. [Practical 09: Information Retrieval (IR)](Practical_09_NLP_Information_Retrieval.ipynb)
+* **Objective:** Build and evaluate classical, probabilistic, and latent semantic search engines from scratch and with standard IR libraries.
+* **Core Topics:**
+  * **Inverted Index & Boolean Retrieval:** Term-postings dictionary construction and boolean query processing (`AND`, `OR`, `AND NOT`).
+  * **Vector Space Model (TF-IDF) & BM25 Ranking:** Comparing cosine-normalized TF-IDF (`TfidfVectorizer`) against `BM25Okapi` (`rank_bm25`) with $k_1$ saturation and $b$ length normalization.
+  * **Latent Semantic Indexing (LSI):** Dimensionality reduction with `TruncatedSVD` for dense semantic retrieval.
+  * **IR Evaluation Metrics:** Computing Precision, Recall, F1, and Mean Average Precision (**MAP**).
+
+---
+
+### 10. [Practical 10: Lexical Resources, Stemming & POS Tagging](Practical_10_NLP_Lexical_Resources.ipynb)
+* **Objective:** Explore structured semantic lexicons, compare morphological stemmers, and train a Part-of-Speech (POS) tagger from scratch.
+* **Core Topics:**
+  * **WordNet Similarity Measures:** Measuring taxonomic semantic similarity (Path, Wu-Palmer) across synsets and analyzing word-sense sensitivity.
+  * **FrameNet Exploration:** Inspecting semantic frames, lexical units, and frame elements/roles via `nltk.corpus.framenet`.
+  * **Stemmer Comparison:** Empirical side-by-side comparison of **Porter**, **Lancaster**, and **Snowball** stemmers.
+  * **POS Tagging from Scratch:** Training and evaluating a statistical POS tagger on the **Penn Treebank** sample (`nltk.corpus.treebank`).
+
+---
+
 ## 🛠️ Tech Stack & Requirements
 
 The notebooks are designed to run smoothly on Google Colab with standard Python 3 runtime. The key libraries utilized include:
 
-* **NLP & Linguistics:** `nltk`, `spacy` (`en_core_web_sm`)
-* **Machine Learning & Evaluation:** `scikit-learn`
+* **NLP & Linguistics:** `nltk` (Gutenberg, WordNet, FrameNet, Penn Treebank, BLEU), `spacy` (`en_core_web_sm`)
+* **Machine Learning & IR:** `scikit-learn`, `rank-bm25`
 * **Data Manipulation:** `pandas`, `numpy`
 * **Visualization:** `matplotlib`, `seaborn`, `wordcloud`
 
